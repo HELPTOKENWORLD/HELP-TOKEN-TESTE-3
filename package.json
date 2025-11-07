@@ -1,0 +1,35 @@
+{
+  "name": "help-token",
+  "version": "1.0.0",
+  "description": "HELP TOKEN - Transformando Criptomoedas em Esperança Real",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "python -m http.server 8000",
+    "deploy": "gh-pages -d ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HELPTOKENWORLD/HELP-TOKEN-TESTE-3.git"
+  },
+  "keywords": [
+    "cryptocurrency",
+    "blockchain",
+    "bsc",
+    "bep20",
+    "charity",
+    "humanitarian",
+    "defi",
+    "dao",
+    "governance",
+    "transparency"
+  ],
+  "author": "HELP TOKEN Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/HELPTOKENWORLD/HELP-TOKEN-TESTE-3/issues"
+  },
+  "homepage": "https://helptokenworld.github.io/HELP-TOKEN-TESTE-3/",
+  "devDependencies": {},
+  "dependencies": {}
+}
